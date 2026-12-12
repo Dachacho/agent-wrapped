@@ -15,7 +15,8 @@ const tokens = f => Object.values(f.models).reduce((a, m) => a + m.input + m.out
 test('antigravity: detect finds both app-data roots', async () => {
   const d = await antigravity.detect(env);
   assert.equal(d.found, true);
-  assert.deepEqual(d.roots.map(p => path.relative(fx, p)).sort(), ['.gemini/antigravity', '.gemini/antigravity-cli']);
+  const posix = p => p.split(path.sep).join('/');
+  assert.deepEqual(d.roots.map(p => posix(path.relative(fx, p))).sort(), ['.gemini/antigravity', '.gemini/antigravity-cli']);
 });
 
 test('antigravity: transcript_full is preferred, conversations are not double counted, tokens and prompts', async () => {
