@@ -8,6 +8,7 @@ import * as opencode from './opencode.mjs';
 import * as pi from './pi.mjs';
 import * as mistralVibe from './mistral-vibe.mjs';
 import * as openclaw from './openclaw.mjs';
+import * as antigravity from './antigravity.mjs';
 
-export const readers = [claudeCode, codex, cursor, geminiCli, qwenCode, opencode, pi, openclaw, mistralVibe];
-export { claudeCode, codex, cursor, geminiCli, qwenCode, opencode, pi, openclaw, mistralVibe };
+export const readers = [claudeCode, codex, cursor, geminiCli, qwenCode, opencode, pi, openclaw, mistralVibe, antigravity];
+export { claudeCode, codex, cursor, geminiCli, qwenCode, opencode, pi, openclaw, mistralVibe, antigravity };

@@ -6,7 +6,7 @@ import { logos } from './render.mjs';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const big = n => n >= 1e12 ? (n / 1e12).toFixed(2) + 'T' : n >= 1e9 ? (n / 1e9).toFixed(1) + 'B' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : Math.round(n).toLocaleString('en-US');
-const NAMES = { 'claude-code': 'Claude Code', codex: 'Codex', cursor: 'Cursor', 'gemini-cli': 'Gemini CLI', 'qwen-code': 'Qwen Code', opencode: 'OpenCode', pi: 'Pi', openclaw: 'OpenClaw', 'mistral-vibe': 'Mistral Vibe' };
+const NAMES = { 'claude-code': 'Claude Code', codex: 'Codex', cursor: 'Cursor', 'gemini-cli': 'Gemini CLI', 'qwen-code': 'Qwen Code', opencode: 'OpenCode', pi: 'Pi', openclaw: 'OpenClaw', antigravity: 'Antigravity', 'mistral-vibe': 'Mistral Vibe' };
 // row themes = the landing's harness palettes (site/index.html), so a row reads as "that harness" at a glance
 const THEME = `
 .r{--bg:#141413;--fg:#f3f0e8;--dim:#8f8c84;--acc:#d77757;--sf:#232220;--line:#f3f0e81f;--fd:'Commit Mono',ui-monospace,monospace;--fwt:700;--fs:normal;--fl:-.04em;--tt:none}

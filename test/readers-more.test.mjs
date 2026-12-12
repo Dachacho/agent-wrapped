@@ -41,7 +41,7 @@ function tempHome(h) {
 }
 
 test('beta readers registered in display order', () => {
-  assert.deepEqual(readers.map(r => r.id), ['claude-code', 'codex', 'cursor', 'gemini-cli', 'qwen-code', 'opencode', 'pi', 'openclaw', 'mistral-vibe']);
+  assert.deepEqual(readers.map(r => r.id), ['claude-code', 'codex', 'cursor', 'gemini-cli', 'qwen-code', 'opencode', 'pi', 'openclaw', 'mistral-vibe', 'antigravity']);
 });
 
 test('beta readers: missing folders → found:false, empty facts; empty Gemini tmp/ is not a find', async () => {

@@ -109,7 +109,7 @@ async function main() {
       try { facts.push(await r.read(env, { year: a.year, onProgress: m => log(`    ${m}`) })); }
       catch (e) { log(`  ${r.label}: could not read (${e.message})`); }
     }
-    if (!facts.length) { log('No agent history found for', a.year, '(looked for Claude Code, Codex, Cursor, Gemini CLI, Qwen Code, OpenCode, Pi, OpenClaw and Mistral Vibe). If your agent keeps its logs somewhere else, open an issue: https://github.com/LeonardoDaviti/agent-wrapped/issues'); process.exit(1); }
+    if (!facts.length) { log('No agent history found for', a.year, '(looked for Claude Code, Codex, Cursor, Gemini CLI, Qwen Code, OpenCode, Pi, OpenClaw, Antigravity and Mistral Vibe). If your agent keeps its logs somewhere else, open an issue: https://github.com/LeonardoDaviti/agent-wrapped/issues'); process.exit(1); }
     let extras = null;
     if (a.git) { try { const { collectExtras } = await import('./stats/git.mjs'); extras = await collectExtras({ home: env.home, year: a.year }); } catch (e) { log(`  git: skipped (${e.message})`); } }
     const handle = a.handle || await handleP;
@@ -185,7 +185,7 @@ async function fetchBoard(w) {
   } catch { return null; }
 }
 const PLAY_ORDER = ['build', 'explore', 'run', 'research', 'delegate', 'life']; // the order of names in --play
-const NAMES = { 'claude-code': 'Claude Code', codex: 'Codex', cursor: 'Cursor', 'gemini-cli': 'Gemini CLI', 'qwen-code': 'Qwen Code', opencode: 'OpenCode', pi: 'Pi', openclaw: 'OpenClaw', 'mistral-vibe': 'Mistral Vibe' };
+const NAMES = { 'claude-code': 'Claude Code', codex: 'Codex', cursor: 'Cursor', 'gemini-cli': 'Gemini CLI', 'qwen-code': 'Qwen Code', opencode: 'OpenCode', pi: 'Pi', openclaw: 'OpenClaw', antigravity: 'Antigravity', 'mistral-vibe': 'Mistral Vibe' };
 // the brief the user's own agent gets: it writes the funny lines from the user's real numbers (we ship no jokes)
 const agentNote = (json, who) => `
 NOTE FOR THE AGENT RUNNING THIS: the wrap is built but has no lines yet. You write them, then open it.

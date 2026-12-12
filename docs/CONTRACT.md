@@ -14,7 +14,7 @@ Runtime: Node ≥ 18 (also Bun/Deno), ES modules, **zero dependencies**. Readers
 
 ```js
 // src/readers/<harness>.mjs
-export const id = 'claude-code';            // 'claude-code' | 'codex' | 'cursor' | 'gemini-cli' | 'qwen-code' | 'opencode' | 'pi' | 'mistral-vibe'
+export const id = 'claude-code';            // 'claude-code' | 'codex' | 'cursor' | 'gemini-cli' | 'qwen-code' | 'opencode' | 'pi' | 'antigravity' | 'mistral-vibe'
 export const label = 'Claude Code';
 export async function detect(env) {}        // → { found: bool, roots: [absolute paths] }
 export async function read(env, opts) {}    // → HarnessFacts

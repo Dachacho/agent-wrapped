@@ -280,7 +280,7 @@ const B64U = {
 if (typeof location !== 'undefined' && /[?&]embed=1/.test(location.search)) document.documentElement.classList.add('embed');
 typeof addEventListener === 'function' && addEventListener('message', e => { const m = e.data; if (m && m.awSkin && window.AW && window.AW.setSkin) window.AW.setSkin(m.awSkin); });
 const SITE = 'https://leonardodaviti.github.io/agent-wrapped/', REPO = 'leonardodaviti/agent-wrapped';
-const HARNESS = { 'claude-code': 'Claude Code', codex: 'Codex', pi: 'Pi', openclaw: 'OpenClaw', 'mistral-vibe': 'Mistral Vibe', opencode: 'OpenCode', hermes: 'Hermes', 'gemini-cli': 'Gemini CLI', cursor: 'Cursor', copilot: 'Copilot CLI', goose: 'Goose', aider: 'Aider', cline: 'Cline' };
+const HARNESS = { 'claude-code': 'Claude Code', codex: 'Codex', pi: 'Pi', openclaw: 'OpenClaw', 'mistral-vibe': 'Mistral Vibe', opencode: 'OpenCode', hermes: 'Hermes', 'gemini-cli': 'Gemini CLI', antigravity: 'Antigravity', cursor: 'Cursor', copilot: 'Copilot CLI', goose: 'Goose', aider: 'Aider', cline: 'Cline' };
 const LABELS = { harness: 'Harness of the Year', model: 'Model of the Year', tokens: 'Tokens', spendings: 'Spendings', prompts: 'Prompts', sessions: 'Sessions', streak: 'Streak', marathon: 'Marathon', swarm: 'Swarm', peakHour: 'Peak hour', politeness: 'Politeness', backseat: 'Backseat driver', lines: 'Lines written', mostResumed: 'Most resumed', wordOfYear: 'Word of the Year', agentClass: 'Agent class', tier: 'Top X%', skill: 'Skill of the Year', tool: 'Tool of the Year', rateLimits: 'Limits reached', atOnce: 'Agents at once', age: 'Agentic Age', twin: 'Agent Twin', youreRight: '“You’re right”', modelRace: 'Model race', caps: 'ALL CAPS', screenshots: 'Screenshots', compactions: 'Compactions', prs: 'Shipped', ctrlZ: 'Ctrl+Z Award', roast: 'Roast' };
 // order in which award values ride along in the QR link (most wanted first)
 const QR_AWARDS = ['rateLimits', 'atOnce', 'skill', 'peakHour', 'politeness', 'backseat', 'youreRight', 'spendings', 'marathon', 'wordOfYear', 'lines', 'ctrlZ', 'prs', 'mostResumed', 'screenshots', 'caps', 'compactions', 'modelRace', 'tool'];
@@ -736,7 +736,7 @@ S.atonce = {
 
 // where you'd land on the public leaderboard (only on your screen): top 3, your neighbours, you; each row in its player's harness theme
 const joinURL = () => `${REPO_URL}/issues/new?template=leaderboard.yml&title=${encodeURIComponent('Leaderboard: @' + (W.handle?.github || 'join'))}&wrap=${B64U.enc(JSON.stringify(compact(W)))}`;
-const HN = { 'claude-code': 'Claude Code', codex: 'Codex', openclaw: 'OpenClaw', cursor: 'Cursor', 'gemini-cli': 'Gemini CLI', 'qwen-code': 'Qwen Code', opencode: 'OpenCode', pi: 'Pi', 'mistral-vibe': 'Mistral Vibe' };
+const HN = { 'claude-code': 'Claude Code', codex: 'Codex', openclaw: 'OpenClaw', cursor: 'Cursor', 'gemini-cli': 'Gemini CLI', 'qwen-code': 'Qwen Code', antigravity: 'Antigravity', opencode: 'OpenCode', pi: 'Pi', 'mistral-vibe': 'Mistral Vibe' };
 S.board = {
   ok: () => !VIEWER && T().tokens > 0, dur: 7000, local: true,
   html: () => {
