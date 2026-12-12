@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/wrapped-agents?label=npx%20wrapped-agents&color=d77757)](https://www.npmjs.com/package/wrapped-agents) [![downloads](https://img.shields.io/npm/dw/wrapped-agents?color=d77757)](https://www.npmjs.com/package/wrapped-agents) [![site](https://img.shields.io/badge/site-leonardodaviti.github.io%2Fagent--wrapped-d77757)](https://leonardodaviti.github.io/agent-wrapped/)
 
-**Your year with AI coding agents, wrapped.** A Spotify-Wrapped-style story of your 2026 with Claude Code, Codex, Cursor, Gemini CLI, Qwen Code, OpenCode, Pi and Mistral Vibe: tokens, harness and model of the year, streaks, how often you said please, how often your agent said "you're right", your agentic age, what it would have cost at API prices, and a roast written by your own agent.
+**Your year with AI coding agents, wrapped.** A Spotify-Wrapped-style story of your 2026 with Claude Code, Codex, Cursor, Gemini CLI, Qwen Code, OpenCode, Pi, Antigravity and Mistral Vibe: tokens, harness and model of the year, streaks, how often you said please, how often your agent said "you're right", your agentic age, what it would have cost at API prices, and a roast written by your own agent.
 
 It runs on your computer. **Your usage data never leaves your machine.**
 
@@ -34,6 +34,7 @@ It opens a story in your browser. The last slide saves images for Instagram stor
 | Qwen Code *(beta)* | `~/.qwen/projects` |
 | OpenCode *(beta)* | `~/.local/share/opencode` |
 | Pi | `~/.pi/agent` |
+| Antigravity *(beta)* | `~/.gemini/antigravity-cli` (`agy`), `~/.gemini/antigravity` (desktop app), `antigravity-ide/`, `antigravity-acp/` |
 | Mistral Vibe | `~/.vibe` |
 
 Read-only. Prompt text is counted inside the reader and never stored: credentials, paths, emails and your user/host names are dropped before anything is counted. Your top projects appear on one slide that only you see: it is never saved, shared or put in the QR link.

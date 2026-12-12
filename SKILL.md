@@ -1,6 +1,6 @@
 ---
 name: agent-wrapped
-description: Wrapped / year in review / recap / stats of your AI coding agents — Claude Code, Codex, Cursor, Gemini CLI, Qwen Code, OpenCode, Pi, Mistral Vibe. Builds a Spotify-Wrapped-style story (tokens, harness and model of the year, streak, politeness, "you're right" count, agentic age, spendings, a roast) from local logs and opens it in the browser, with shareable images for X, Instagram and Reddit. Use when the user asks for their wrapped, year in review, recap, or agent/AI coding stats. Runs locally; usage data never leaves the machine.
+description: Wrapped / year in review / recap / stats of your AI coding agents — Claude Code, Codex, Cursor, Gemini CLI, Qwen Code, OpenCode, Pi, Antigravity, Mistral Vibe. Builds a Spotify-Wrapped-style story (tokens, harness and model of the year, streak, politeness, "you're right" count, agentic age, spendings, a roast) from local logs and opens it in the browser, with shareable images for X, Instagram and Reddit. Use when the user asks for their wrapped, year in review, recap, or agent/AI coding stats. Runs locally; usage data never leaves the machine.
 ---
 
 # Agent Wrapped
@@ -15,7 +15,7 @@ Run, in a terminal (read-only over the user's agent logs; writes only to the tem
 npx -y wrapped-agents@1.5.0 --json --no-open
 ```
 
-It prints the path of `wrapped-<year>.json`. Before running, tell the user in one sentence: it reads their local agent logs (~/.claude, ~/.codex, Cursor, ~/.gemini, ~/.qwen, OpenCode, ~/.pi, ~/.vibe) read-only and nothing about their usage leaves the machine.
+It prints the path of `wrapped-<year>.json`. Before running, tell the user in one sentence: it reads their local agent logs (~/.claude, ~/.codex, Cursor, ~/.gemini, ~/.qwen, OpenCode, ~/.pi, Antigravity, ~/.vibe) read-only and nothing about their usage leaves the machine.
 
 No Node? Use the first that exists: `bunx wrapped-agents@1.5.0 --json --no-open` · `deno run -A npm:wrapped-agents@1.5.0 --json --no-open` · or `git clone --depth 1 --branch v1.5.0 https://github.com/LeonardoDaviti/agent-wrapped "$TMPDIR/agent-wrapped" && node "$TMPDIR/agent-wrapped/src/cli.mjs" --json --no-open`. If none works, say so and point to https://leonardodaviti.github.io/agent-wrapped.
 

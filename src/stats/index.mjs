@@ -10,8 +10,8 @@ import { agentTwin } from './twin.mjs';
 import { buildAwards } from './awards.mjs';
 
 export const SKINS = ['wrapped', 'anthropic', 'claude-code', 'codex', 'cursor', 'gemini-cli', 'opencode', 'pi', 'openclaw', 'hermes', 'mistral-vibe'];
-/** harnesses that wear another harness's skin (Qwen Code forked Gemini CLI) */
-const SKIN_OF = { 'qwen-code': 'gemini-cli' };
+/** harnesses that wear another harness's skin (Qwen Code forked Gemini CLI; Antigravity runs Gemini) */
+const SKIN_OF = { 'qwen-code': 'gemini-cli', antigravity: 'gemini-cli' };
 
 const isNum = v => typeof v === 'number' && Number.isFinite(v);
 /** sum that stays null when every input is unknown */

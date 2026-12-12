@@ -29,6 +29,7 @@ const HARNESS = [
   ['cursor', 'Cursor', 'Cursor/User (state.vscdb) and ~/.cursor/chats', 'Agent chats from the editor and the Cursor CLI are counted together (needs Node 22.5+).'],
   ['gemini-cli', 'Gemini CLI', '~/.gemini/tmp', 'Qwen Code users get the same treatment from ~/.qwen.'],
   ['opencode', 'OpenCode', '~/.local/share/opencode', 'Both the SQLite store and the older JSON storage are read.'],
+  ['antigravity', 'Antigravity', '~/.gemini/antigravity-cli and ~/.gemini/antigravity', 'The `agy` CLI and the desktop app share the same brain transcripts; transcript_full.jsonl is preferred when present.'],
 ];
 const page = (id, name, where, note) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${name} Wrapped 2026 — your year with ${name}, wrapped · Agent Wrapped</title>
